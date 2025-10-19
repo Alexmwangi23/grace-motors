@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isuzu Vehicle Shop - Thika, Kenya</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #1e3a8a; /* Blue background */
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #1e3a8a;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 3px solid #3b82f6;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        nav {
+            background: #3b82f6;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        section h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+            color: #ffd700; /* Gold for headings */
+            text-align: center;
+        }
+
+        section p {
+            font-size: 1.1em;
+            margin-bottom: 15px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .vehicles {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .vehicle {
+            background: #fff;
+            color: #333;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            padding: 15px;
+        }
+
+        .vehicle img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .vehicle h3 {
+            font-size: 1.5em;
+            margin: 10px 0;
+        }
+
+        .vehicle p {
+            font-size: 1em;
+            color: #555;
+        }
+
+        .contact-info {
+            text-align: center;
+            font-size: 1.2em;
+        }
+
+        .contact-info p {
+            margin: 10px 0;
+        }
+
+        .contact-info a {
+            color: #ffd700;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background: #3b82f6;
+            text-align: center;
+            padding: 15px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        @media (max-width: 768px) {
+            .vehicles {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 2em;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Isuzu Vehicle Shop</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#vehicles">Vehicles</a>
+            <a href="#about">About Us</a>
+            <a href="#contacts">Contacts</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section id="home">
+            <h2>Welcome to Isuzu Vehicle Shop</h2>
+            <p>Isuzu vehicles are widely recognized for their outstanding <strong>durability, reliability, and performance</strong>, making them a trusted choice in both commercial and personal transportation. Built with precision engineering and advanced Japanese technology, Isuzu vehicles are designed to endure tough terrains, heavy loads, and challenging driving conditions. Their engines are known for exceptional <strong>fuel efficiency</strong>, providing power without compromising economy an essential feature for long-distance and industrial use.</p>
+            <p>A major strength of Isuzu lies in its <strong>commitment to quality and innovation</strong>. The brand continually enhances safety, comfort, and sustainability through modern features and eco-friendly diesel technology. Isuzu trucks, in particular, have earned a global reputation for strength and longevity, often lasting decades with proper maintenance. Whether it's the rugged <strong>Isuzu D-Max</strong> pickup or the reliable <strong>Isuzu NPR</strong> commercial truck, the brand consistently delivers exceptional performance.</p>
+            <p>Beyond engineering excellence, Isuzu vehicles embody <strong>practicality and resilience</strong>. They are built to serve trusted by farmers, businesses, and families alike. Their low maintenance costs, robust chassis, and adaptable design make them ideal for both urban and off-road environments. Ultimately, Isuzu's strength lies not just in its vehicles but in its philosophy: to build machines that work as hard as the people who drive them reliable, tough, and enduring.</p>
+        </section>
+
+        <section id="vehicles">
+            <h2>Our Isuzu Vehicles</h2>
+            <div class="vehicles">
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+D-Max+Pickup" alt="Isuzu D-Max Pickup">
+                    <h3>Isuzu D-Max Pickup</h3>
+                    <p>Price: KES 4,500,000</p>
+                    <p>Rugged and reliable, perfect for off-road and heavy-duty tasks.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+NPR+Truck" alt="Isuzu NPR Truck">
+                    <h3>Isuzu NPR Truck</h3>
+                    <p>Price: KES 6,200,000</p>
+                    <p>Ideal for commercial deliveries with excellent fuel efficiency.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+FVR+Lorry" alt="Isuzu FVR Lorry">
+                    <h3>Isuzu FVR Lorry</h3>
+                    <p>Price: KES 8,700,000</p>
+                    <p>Heavy-duty lorry for large cargo transport.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+NQR+Bus" alt="Isuzu NQR Bus">
+                    <h3>Isuzu NQR Bus</h3>
+                    <p>Price: KES 9,500,000</p>
+                    <p>Spacious and safe, designed for passenger transport.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+Trailer" alt="Isuzu Trailer">
+                    <h3>Isuzu Trailer</h3>
+                    <p>Price: KES 12,000,000</p>
+                    <p>Robust trailer for long-haul logistics.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+NMR85H+Truck" alt="Isuzu NMR85H Truck">
+                    <h3>Isuzu NMR85H Truck</h3>
+                    <p>Price: KES 5,800,000</p>
+                    <p>Light-duty truck for urban deliveries and small businesses.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+NQR81K+Lorry" alt="Isuzu NQR81K Lorry">
+                    <h3>Isuzu NQR81K Lorry</h3>
+                    <p>Price: KES 7,500,000</p>
+                    <p>Medium-duty lorry with versatile cargo options.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+Elf+Truck" alt="Isuzu Elf Truck">
+                    <h3>Isuzu Elf Truck</h3>
+                    <p>Price: KES 4,200,000</p>
+                    <p>Compact truck for tight urban spaces and efficiency.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+FVZ34T+Lorry" alt="Isuzu FVZ34T Lorry">
+                    <h3>Isuzu FVZ34T Lorry</h3>
+                    <p>Price: KES 10,500,000</p>
+                    <p>Heavy-duty lorry with cargo chassis for customization.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+FVZ34N+Tripper" alt="Isuzu FVZ34N Tripper">
+                    <h3>Isuzu FVZ34N Tripper</h3>
+                    <p>Price: KES 11,200,000</p>
+                    <p>Durable tipper lorry for construction sites.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+NMR+Bus" alt="Isuzu NMR Bus">
+                    <h3>Isuzu NMR 25 Seater Bus</h3>
+                    <p>Price: KES 8,900,000</p>
+                    <p>Comfortable bus for passenger transport.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+FRR+Truck" alt="Isuzu FRR Truck">
+                    <h3>Isuzu FRR Truck</h3>
+                    <p>Price: KES 9,000,000</p>
+                    <p>Medium-duty truck for reliable performance.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+FTS+Truck" alt="Isuzu FTS Truck">
+                    <h3>Isuzu FTS Truck</h3>
+                    <p>Price: KES 10,000,000</p>
+                    <p>Heavy-duty truck for demanding loads.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+FVZ+Truck" alt="Isuzu FVZ Truck">
+                    <h3>Isuzu FVZ Truck</h3>
+                    <p>Price: KES 13,500,000</p>
+                    <p>Heavy-duty truck for extreme conditions.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+NLR+Truck" alt="Isuzu NLR Truck">
+                    <h3>Isuzu NLR Truck</h3>
+                    <p>Price: KES 5,000,000</p>
+                    <p>Light-duty truck for everyday use.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+NPS+Truck" alt="Isuzu NPS Truck">
+                    <h3>Isuzu NPS Truck</h3>
+                    <p>Price: KES 6,800,000</p>
+                    <p>Medium-duty truck with high payload.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+NQR+Bus" alt="Isuzu NQR Bus">
+                    <h3>Isuzu NQR Bus</h3>
+                    <p>Price: KES 10,200,000</p>
+                    <p>Large passenger bus for group travel.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+FTR+Truck" alt="Isuzu FTR Truck">
+                    <h3>Isuzu FTR Truck</h3>
+                    <p>Price: KES 11,800,000</p>
+                    <p>Heavy-duty truck for logistics.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+GIGA+Truck" alt="Isuzu GIGA Truck">
+                    <h3>Isuzu GIGA Truck</h3>
+                    <p>Price: KES 15,000,000</p>
+                    <p>Super heavy-duty truck for industrial use.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+Trailer+Chassis" alt="Isuzu Trailer Chassis">
+                    <h3>Isuzu Trailer Chassis</h3>
+                    <p>Price: KES 9,500,000</p>
+                    <p>Customizable trailer for cargo hauling.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+N-Series+Trailer" alt="Isuzu N-Series Trailer">
+                    <h3>Isuzu N-Series Trailer</h3>
+                    <p>Price: KES 7,200,000</p>
+                    <p>Light trailer for small-scale transport.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+F-Series+Trailer" alt="Isuzu F-Series Trailer">
+                    <h3>Isuzu F-Series Trailer</h3>
+                    <p>Price: KES 14,000,000</p>
+                    <p>Heavy trailer for long-haul freight.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+D-Max+Double+Cab" alt="Isuzu D-Max Double Cab">
+                    <h3>Isuzu D-Max Double Cab</h3>
+                    <p>Price: KES 5,200,000</p>
+                    <p>Double cab pickup for family and work.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+mu-X+SUV" alt="Isuzu mu-X SUV">
+                    <h3>Isuzu mu-X SUV</h3>
+                    <p>Price: KES 6,500,000</p>
+                    <p>Luxury SUV with off-road capabilities.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+NMR+Truck" alt="Isuzu NMR Truck">
+                    <h3>Isuzu NMR Truck</h3>
+                    <p>Price: KES 5,500,000</p>
+                    <p>Versatile light truck for urban use.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+FVZ+Tipper" alt="Isuzu FVZ Tipper">
+                    <h3>Isuzu FVZ Tipper</h3>
+                    <p>Price: KES 12,500,000</p>
+                    <p>Heavy-duty tipper for construction.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+D-Max+Single+Cab" alt="Isuzu D-Max Single Cab">
+                    <h3>Isuzu D-Max Single Cab</h3>
+                    <p>Price: KES 4,000,000</p>
+                    <p>Compact pickup for solo commercial use.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+N-Series+Diesel" alt="Isuzu N-Series Diesel">
+                    <h3>Isuzu N-Series Diesel</h3>
+                    <p>Price: KES 4,800,000</p>
+                    <p>Efficient diesel truck for daily operations.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+F-Series+Medium" alt="Isuzu F-Series Medium">
+                    <h3>Isuzu F-Series Medium</h3>
+                    <p>Price: KES 8,000,000</p>
+                    <p>Medium-duty F-Series for versatile hauling.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+Forward+FVR" alt="Isuzu Forward FVR">
+                    <h3>Isuzu Forward FVR</h3>
+                    <p>Price: KES 9,200,000</p>
+                    <p>Forward series lorry for medium loads.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+GIGA+FVZ" alt="Isuzu GIGA FVZ">
+                    <h3>Isuzu GIGA FVZ</h3>
+                    <p>Price: KES 14,500,000</p>
+                    <p>GIGA heavy-duty for industrial transport.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+NQR+500" alt="Isuzu NQR 500">
+                    <h3>Isuzu NQR 500</h3>
+                    <p>Price: KES 7,000,000</p>
+                    <p>500 series lorry for standard cargo.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+Elf+NLR" alt="Isuzu Elf NLR">
+                    <h3>Isuzu Elf NLR</h3>
+                    <p>Price: KES 4,500,000</p>
+                    <p>NLR Elf for light commercial needs.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+F-Series+Tipper" alt="Isuzu F-Series Tipper">
+                    <h3>Isuzu F-Series Tipper</h3>
+                    <p>Price: KES 9,800,000</p>
+                    <p>Tipper variant for construction.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+N-Series+Bus" alt="Isuzu N-Series Bus">
+                    <h3>Isuzu N-Series Bus</h3>
+                    <p>Price: KES 8,500,000</p>
+                    <p>N-Series bus for short routes.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+Forward+NPR" alt="Isuzu Forward NPR">
+                    <h3>Isuzu Forward NPR</h3>
+                    <p>Price: KES 6,900,000</p>
+                    <p>NPR Forward for reliable hauling.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+D-Max+V-Cross" alt="Isuzu D-Max V-Cross">
+                    <h3>Isuzu D-Max V-Cross</h3>
+                    <p>Price: KES 5,000,000</p>
+                    <p>V-Cross variant for adventure.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+mu-X+3.0L" alt="Isuzu mu-X 3.0L">
+                    <h3>Isuzu mu-X 3.0L</h3>
+                    <p>Price: KES 7,200,000</p>
+                    <p>3.0L SUV for family use.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+mu-X+1.9L" alt="Isuzu mu-X 1.9L">
+                    <h3>Isuzu mu-X 1.9L</h3>
+                    <p>Price: KES 6,000,000</p>
+                    <p>1.9L SUV with efficiency.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+FVZ+Series" alt="Isuzu FVZ Series">
+                    <h3>Isuzu FVZ Series</h3>
+                    <p>Price: KES 13,000,000</p>
+                    <p>FVZ series for heavy logistics.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+N-Series+Reward" alt="Isuzu N-Series Reward">
+                    <h3>Isuzu N-Series Reward</h3>
+                    <p>Price: KES 5,300,000</p>
+                    <p>Reward edition for enhanced features.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+Elf+4-Ton" alt="Isuzu Elf 4-Ton">
+                    <h3>Isuzu Elf 4-Ton</h3>
+                    <p>Price: KES 4,800,000</p>
+                    <p>4-ton capacity for medium loads.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+FVR+Series" alt="Isuzu FVR Series">
+                    <h3>Isuzu FVR Series</h3>
+                    <p>Price: KES 8,900,000</p>
+                    <p>FVR for versatile medium-duty.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+NLR+77E" alt="Isuzu NLR 77E">
+                    <h3>Isuzu NLR 77E</h3>
+                    <p>Price: KES 3,500,000</p>
+                    <p>Affordable light-duty option.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+G-Series" alt="Isuzu G-Series">
+                    <h3>Isuzu G-Series</h3>
+                    <p>Price: KES 16,000,000</p>
+                    <p>G-Series for super heavy-duty.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+D-Max+Regular+Cab" alt="Isuzu D-Max Regular Cab">
+                    <h3>Isuzu D-Max Regular Cab</h3>
+                    <p>Price: KES 3,800,000</p>
+                    <p>Regular cab for basic utility.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+F-Series+Trailer" alt="Isuzu F-Series Trailer">
+                    <h3>Isuzu F-Series Trailer</h3>
+                    <p>Price: KES 14,000,000</p>
+                    <p>Heavy trailer for freight.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+NQR+500P" alt="Isuzu NQR 500P">
+                    <h3>Isuzu NQR 500P</h3>
+                    <p>Price: KES 7,200,000</p>
+                    <p>500P lorry for payload efficiency.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+Elf+NMR" alt="Isuzu Elf NMR">
+                    <h3>Isuzu Elf NMR</h3>
+                    <p>Price: KES 4,900,000</p>
+                    <p>NMR Elf for light commercial.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+FVZ+Tipper+Series" alt="Isuzu FVZ Tipper Series">
+                    <h3>Isuzu FVZ Tipper Series</h3>
+                    <p>Price: KES 12,800,000</p>
+                    <p>Tipper series for building projects.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+D-Max+V-Cross+Adventure" alt="Isuzu D-Max V-Cross Adventure">
+                    <h3>Isuzu D-Max V-Cross Adventure</h3>
+                    <p>Price: KES 5,500,000</p>
+                    <p>Adventure edition for off-road.</p>
+                </div>
+                <div class="vehicle">
+                    <img src="https://via.placeholder.com/300x200?text=Isuzu+mu-X+Premium" alt="Isuzu mu-X Premium">
+                    <h3>Isuzu mu-X Premium</h3>
+                    <p>Price: KES 7,000,000</p>
+                    <p>Premium SUV for luxury drive.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>About Us</h2>
+            <p>Our Isuzu vehicle shop is the perfect destination for anyone seeking quality, reliability, and exceptional service 🚗✨. We take pride in offering a full range of Isuzu models from powerful pickups to durable commercial trucks each backed by manufacturer warranties and expert maintenance support. Our team is highly trained and passionate about helping customers find the ideal vehicle for their needs, ensuring a smooth and transparent buying experience.</p>
+            <p>At our shop, customer satisfaction is our top priority. We provide flexible financing options, genuine spare parts, and professional after-sales services to keep your Isuzu running at its best. Every vehicle is thoroughly inspected for performance and safety before sale. Whether you're a business owner or an individual driver, we guarantee dependable vehicles, fair prices, and personalized attention. Experience excellence, trust, and strength with every Isuzu you drive from our shop. Thank you for choosing us! 🙏💪</p>
+        </section>
+
+        <section id="contacts">
+            <h2>Contact Us</h2>
+            <div class="contact-info">
+                <p>Email: <a href="mailto:mercywawesh123@gmail.com">mercywawesh123@gmail.com</a></p>
+                <p>Phone: <a href="tel:+254116190650">0116190650</a></p>
+                <p>Location: Thika, Kiambu, Kenya</p>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Isuzu Vehicle Shop. All rights reserved.</p>
+    </footer>
+</body>
+</html>
